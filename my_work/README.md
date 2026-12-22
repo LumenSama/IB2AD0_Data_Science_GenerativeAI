@@ -32,6 +32,7 @@ Each notebook I worked through ends with a **What I found** section.
 | `06_seminar_tasks/S4_When_Accuracy_Misleads` | Week 4 question | A 90%-accurate model can catch zero dropouts |
 | `06_seminar_tasks/week7_.../LP_7_01, LP_7_02` | Week 7 options A and B | 39% duplicates probably genuine; GBDT best on loans (0.886) |
 | `06_seminar_tasks/week7_.../LP_Class_Test` | In-class test (7 Dec) | EDA of life expectancy |
+| `07_bess_capstone/LP_BESS_PZU_price_forecasting` | **My own project:** forecasting Romanian PZU prices for battery arbitrage | Winter spread is smallest and widening with solar; GBDT captures 90% of perfect-foresight revenue (naive 87%) |
 | `06_seminar_tasks/S8_S9_...md` | Weeks 8–9: Transformer Explainer, NotebookLM RAG | Done in the browser (my notes inside) |
 
 Every other notebook was run end to end and ends with a **What I found** section. Two exceptions: `LP_2_04` needs `fake_sales.xlsx`, which I don't have, and `LP_8_01` needs a GPU (run in Colab).
