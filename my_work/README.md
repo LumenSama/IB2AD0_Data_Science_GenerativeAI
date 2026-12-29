@@ -35,7 +35,7 @@ Each notebook I worked through ends with a **What I found** section.
 | `07_bess_capstone/LP_BESS_PZU_price_forecasting` | **My own project:** forecasting Romanian PZU prices for battery arbitrage | Winter spread is smallest and widening with solar; GBDT captures 90% of perfect-foresight revenue (naive 87%) |
 | `06_seminar_tasks/S8_S9_...md` | Weeks 8–9: Transformer Explainer, NotebookLM RAG | Done in the browser (my notes inside) |
 
-Every other notebook was run end to end and ends with a **What I found** section. Two exceptions: `LP_2_04` needs `fake_sales.xlsx`, which I don't have, and `LP_8_01` needs a GPU (run in Colab).
+Every other notebook was run end to end and ends with a **What I found** section. One exception: `LP_2_04` needs `fake_sales.xlsx`, which I don't have. `LP_8_01` was run on a Colab GPU.
 
 ## Essay cross-reference
 _To be completed when the essay is drafted: essay section → notebook → finding._
